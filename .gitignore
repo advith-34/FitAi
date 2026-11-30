@@ -1,0 +1,18 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node.js
+node_modules/
+dist/
+
+# Dataset & Models
+D:/Medley/
+*.mp4
+*.csv
+backend/models/*.pt
+ml_training/exports/*.pt
+
+# Env
+.env
